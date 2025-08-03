@@ -1,0 +1,26 @@
+.app {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    &__btn {
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: none;
+        background-color: rgb(195, 187, 224);
+        font-size: 15px;
+        transition: background-color 0.2s;
+
+        &:hover {
+            background-color: rgb(179, 162, 224);
+            cursor: pointer;
+        }
+        &:disabled {
+            cursor: not-allowed;
+        }
+    }
+}
